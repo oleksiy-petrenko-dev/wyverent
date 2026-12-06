@@ -1,0 +1,24 @@
+{
+    "name": "wyverent/wyverent",
+    "description": "The Wyverent application shared core.",
+    "license": "proprietary",
+    "version": "99.0.0",
+    "require": {
+        "php": ">=8.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Wyverent\\Core\\": "src/"
+        },
+        "files": [
+            "src/Kesh.php"
+        ]
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Wyverent\\Core\\CoreServiceProvider"
+            ]
+        }
+    }
+}
